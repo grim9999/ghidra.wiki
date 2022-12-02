@@ -41,3 +41,9 @@
 `array.array InstructionDB.getOpObjects(index)`
 
 `ex) mov EBP-4, 0x10 の場合、InstructionDB.getObjects(0)[1] で-4が取得される`
+
+* 特定のバイト列が存在するアドレスを取得する
+
+`Address[] findBytes(None, pattern, 0)`
+
+`patternは '\xe8.{4}\x83\xc4\x10\x8b.{2}' のように16進数文字列で記載し、正規表現が使える`
