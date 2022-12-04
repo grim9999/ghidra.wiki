@@ -41,3 +41,14 @@
 );`
 > tokenHandleはTOKEN_ADJUST_PRIVILEGES特権を持っている必要がある
 > 関数が成功すると、0 以外の値が返る。
+
+## GetTokenInformation
+
+`BOOL GetTokenInformation(
+  [in]            HANDLE                  TokenHandle,
+  [in]            TOKEN_INFORMATION_CLASS TokenInformationClass,
+  [out, optional] LPVOID                  TokenInformation,
+  [in]            DWORD                   TokenInformationLength,
+  [out]           PDWORD                  ReturnLength
+);`
+> プロセスはTOKEN_QUERY特権を持っている必要がある
