@@ -59,7 +59,8 @@
 
 > CSIDL値一覧は[こちら](http://chokuto.ifdef.jp/urawaza/prm/CSIDL.html)
 
+![image](https://user-images.githubusercontent.com/110430286/205481517-f0619b22-0904-4c31-bfec-334cf77a352f.png)
+
 ## GetFileAttributes
 > ファイルの属性を取得する。
 > 戻り値はDWORD型で、各属性がフラグで設定されている。フラグ一覧は[こちら](https://learn.microsoft.com/ja-jp/windows/win32/fileio/file-attribute-constants)
-![image](https://user-images.githubusercontent.com/110430286/205481517-f0619b22-0904-4c31-bfec-334cf77a352f.png)
