@@ -58,3 +58,7 @@
 > CSIDL値から、対応するフォルダのパス名を取得する。
 
 > CSIDL値一覧は[こちら](http://chokuto.ifdef.jp/urawaza/prm/CSIDL.html)
+
+## GetFileAttributes
+> ファイルの属性を取得する。
+> 戻り値はDWORD型で、各属性がフラグで設定されている。フラグ一覧は[こちら](https://learn.microsoft.com/ja-jp/windows/win32/fileio/file-attribute-constants)
