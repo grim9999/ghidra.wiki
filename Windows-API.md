@@ -6,6 +6,9 @@
   [in]  DWORD   DesiredAccess,
   [out] PHANDLE TokenHandle
 );`
+> DesiredAccessにTokenに対して行いたい操作を指定する
+> 関数が成功すると戻り値は 0 以外、失敗すると0を返す。
+
 * DesiredAccess
 `//Use these for DesiredAccess
     public const UInt32 STANDARD_RIGHTS_REQUIRED = 0x000F0000;
@@ -25,3 +28,16 @@
         TOKEN_ADJUST_PRIVILEGES | TOKEN_ADJUST_GROUPS | TOKEN_ADJUST_DEFAULT |
         TOKEN_ADJUST_SESSIONID);
     Source: Link to ''http://groups.google.com/group/microsoft.public.dotnet.general/browse_thread/thread/5742d50ec2e9f798/c702b8d7771f9016lnk=st&q=OpenProcessToken+0x00020000&rnum=1&hl=en#c702b8d7771f9016''`
+
+## AdjustTokenPrivileges
+
+`BOOL AdjustTokenPrivileges(
+  [in]            HANDLE            TokenHandle,
+  [in]            BOOL              DisableAllPrivileges,
+  [in, optional]  PTOKEN_PRIVILEGES NewState,
+  [in]            DWORD             BufferLength,
+  [out, optional] PTOKEN_PRIVILEGES PreviousState,
+  [out, optional] PDWORD            ReturnLength
+);`
+> tokenHandleはTOKEN_ADJUST_PRIVILEGES特権を持っている必要がある
+> 関数が成功すると、0 以外の値が返る。
