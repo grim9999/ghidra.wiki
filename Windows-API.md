@@ -52,3 +52,9 @@
   [out]           PDWORD                  ReturnLength
 );`
 > プロセスはTOKEN_QUERY特権を持っている必要がある
+
+# ファイル/フォルダ
+## SHGetFolderPath
+> CSIDL値から、対応するフォルダのパス名を取得する。
+
+> CSIDL値一覧は[こちら](http://chokuto.ifdef.jp/urawaza/prm/CSIDL.html)
