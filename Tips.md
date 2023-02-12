@@ -10,3 +10,8 @@
 ![image](https://user-images.githubusercontent.com/110430286/218240860-127daab8-d20d-4d4e-99a3-59e80822296d.png)
 ![image](https://user-images.githubusercontent.com/110430286/218240778-a5161fd8-1b29-4173-8266-77eec4ce15b2.png)
 ![image](https://user-images.githubusercontent.com/110430286/218240934-65f76937-c07b-4358-8b36-b1ed8c36d5ee.png)
+
+## シェルコードを解析する際のGhidraとデバッガのセッティング
+* シェルコードのダンプを取得する。基本的にシェルコードは動的に確保されたRWXメモリに展開されるので、該当メモリをProcessHackerでダンプするのが楽
+* シェルコードのエントリポイントでデバッガをブレークした状態で、VMWareスナップショットを撮る
+* シェルコードのダンプをGhidraに読み込む際に、ProcessHackerでダンプした際のベースアドレスにロードすると、Ghidraとデバッガのアドレスが一致して解析しやすくなる
